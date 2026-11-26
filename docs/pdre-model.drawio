@@ -1,0 +1,121 @@
+<mxfile host="Electron">
+  <diagram id="core" name="Расчёт маршрута">
+    <mxGraphModel dx="1713" dy="1014" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1670" pageHeight="1122" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=0;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=30;fontColor=#143D33;fontStyle=1;" value="Калькулятор ПДРЕ" vertex="1">
+          <mxGeometry height="46" width="700" x="45" y="36" as="geometry" />
+        </mxCell>
+        <mxCell id="calculation" parent="1" style="swimlane;html=0;horizontal=1;startSize=46;collapsible=0;rounded=0;fillColor=#20594B;swimlaneFillColor=#FFFFFF;strokeColor=#86A99D;fontColor=#FFFFFF;fontSize=18;fontStyle=1;align=left;spacingLeft=14;verticalAlign=middle;" value="Расчёт · calculation" vertex="1">
+          <mxGeometry height="730" width="350" x="485" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="calculation-id" parent="calculation" style="shape=rectangle;html=0;rounded=0;align=left;spacingLeft=12;verticalAlign=middle;strokeColor=#D5E2DB;fillColor=#F6FAF7;fontColor=#153F35;fontSize=15;" value="id   ·   PK" vertex="1">
+          <mxGeometry height="36" width="350" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="calculation-route_name" parent="calculation" style="shape=rectangle;html=0;rounded=0;align=left;spacingLeft=12;verticalAlign=middle;strokeColor=#D5E2DB;fillColor=#F6FAF7;fontColor=#153F35;fontSize=15;" value="route_name · varchar(120) · NOT NULL" vertex="1">
+          <mxGeometry height="36" width="350" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="calculation-date" parent="calculation" style="shape=rectangle;html=0;rounded=0;align=left;spacingLeft=12;verticalAlign=middle;strokeColor=#D5E2DB;fillColor=#F6FAF7;fontColor=#153F35;fontSize=15;" value="calculated_on · date" vertex="1">
+          <mxGeometry height="36" width="350" y="154" as="geometry" />
+        </mxCell>
+        <mxCell id="calculation-unit" parent="calculation" style="shape=rectangle;html=0;rounded=0;align=left;spacingLeft=12;verticalAlign=middle;strokeColor=#D5E2DB;fillColor=#F6FAF7;fontColor=#153F35;fontSize=15;" value="period_unit · сутки / месяц / сезон / год" vertex="1">
+          <mxGeometry height="36" width="350" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="calculation-days" parent="calculation" style="shape=rectangle;html=0;rounded=0;align=left;spacingLeft=12;verticalAlign=middle;strokeColor=#D5E2DB;fillColor=#F6FAF7;fontColor=#153F35;fontSize=15;" value="period_days · integer &gt; 0" vertex="1">
+          <mxGeometry height="36" width="350" y="226" as="geometry" />
+        </mxCell>
+        <mxCell id="calculation-season" parent="calculation" style="shape=rectangle;html=0;rounded=0;align=left;spacingLeft=12;verticalAlign=middle;strokeColor=#D5E2DB;fillColor=#F6FAF7;fontColor=#153F35;fontSize=15;" value="season_label · text, необязательно" vertex="1">
+          <mxGeometry height="36" width="350" y="262" as="geometry" />
+        </mxCell>
+        <mxCell id="calculation-mode" parent="calculation" style="shape=rectangle;html=0;rounded=0;align=left;spacingLeft=12;verticalAlign=middle;strokeColor=#D5E2DB;fillColor=#F6FAF7;fontColor=#153F35;fontSize=15;" value="calculation_method · формула расчёта" vertex="1">
+          <mxGeometry height="36" width="350" y="298" as="geometry" />
+        </mxCell>
+        <mxCell id="calculation-trip" parent="calculation" style="shape=rectangle;html=0;rounded=0;align=left;spacingLeft=12;verticalAlign=middle;strokeColor=#D5E2DB;fillColor=#F6FAF7;fontColor=#153F35;fontSize=15;" value="trip_days · дней на маршруте" vertex="1">
+          <mxGeometry height="36" width="350" y="334" as="geometry" />
+        </mxCell>
+        <mxCell id="calculation-calendar" parent="calculation" style="shape=rectangle;html=0;rounded=0;align=left;spacingLeft=12;verticalAlign=middle;strokeColor=#D5E2DB;fillColor=#F6FAF7;fontColor=#153F35;fontSize=15;" value="period_month · номер месяца, 1–12¹" vertex="1">
+          <mxGeometry height="36" width="350" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="calculation-year" parent="calculation" style="shape=rectangle;html=0;rounded=0;align=left;spacingLeft=12;verticalAlign=middle;strokeColor=#D5E2DB;fillColor=#F6FAF7;fontColor=#153F35;fontSize=15;" value="period_year · год расчётного периода¹" vertex="1">
+          <mxGeometry height="36" width="350" y="406" as="geometry" />
+        </mxCell>
+        <mxCell id="calculation-access-hours" parent="calculation" style="shape=rectangle;html=0;rounded=0;align=left;spacingLeft=12;verticalAlign=middle;strokeColor=#D5E2DB;fillColor=#F6FAF7;fontColor=#153F35;fontSize=15;" value="access_hours · часов доступа в сутки" vertex="1">
+          <mxGeometry height="36" width="350" y="442" as="geometry" />
+        </mxCell>
+        <mxCell id="calculation-manual-min" parent="calculation" style="shape=rectangle;html=0;rounded=0;align=left;spacingLeft=12;verticalAlign=middle;strokeColor=#D5E2DB;fillColor=#F6FAF7;fontColor=#153F35;fontSize=15;" value="manual_min_groups · групп/сутки вручную" vertex="1">
+          <mxGeometry height="36" width="350" y="478" as="geometry" />
+        </mxCell>
+        <mxCell id="calculation-group-size" parent="calculation" style="shape=rectangle;html=0;rounded=0;align=left;spacingLeft=12;verticalAlign=middle;strokeColor=#D5E2DB;fillColor=#F6FAF7;fontColor=#153F35;fontSize=15;fontSize=13;" value="group_size · среднее чел. с сопровождающими" vertex="1">
+          <mxGeometry height="36" width="350" y="514" as="geometry" />
+        </mxCell>
+        <mxCell id="calculation-ecological_factor" parent="calculation" style="shape=rectangle;html=0;rounded=0;align=left;spacingLeft=12;verticalAlign=middle;strokeColor=#D5E2DB;fillColor=#F6FAF7;fontColor=#153F35;fontSize=13;" value="ecological_factor · экологический" vertex="1">
+          <mxGeometry height="36" width="350" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="calculation-social_factor" parent="calculation" style="shape=rectangle;html=0;rounded=0;align=left;spacingLeft=12;verticalAlign=middle;strokeColor=#D5E2DB;fillColor=#F6FAF7;fontColor=#153F35;fontSize=13;" value="social_factor · социальный" vertex="1">
+          <mxGeometry height="36" width="350" y="586" as="geometry" />
+        </mxCell>
+        <mxCell id="calculation-socioeconomic_factor" parent="calculation" style="shape=rectangle;html=0;rounded=0;align=left;spacingLeft=12;verticalAlign=middle;strokeColor=#D5E2DB;fillColor=#F6FAF7;fontColor=#153F35;fontSize=13;" value="socioeconomic_factor · социально-экономический" vertex="1">
+          <mxGeometry height="36" width="350" y="622" as="geometry" />
+        </mxCell>
+        <mxCell id="calculation-sociocultural_factor" parent="calculation" style="shape=rectangle;html=0;rounded=0;align=left;spacingLeft=12;verticalAlign=middle;strokeColor=#D5E2DB;fillColor=#F6FAF7;fontColor=#153F35;fontSize=13;" value="sociocultural_factor · социокультурный" vertex="1">
+          <mxGeometry height="36" width="350" y="658" as="geometry" />
+        </mxCell>
+        <mxCell id="calculation-management_factor" parent="calculation" style="shape=rectangle;html=0;rounded=0;align=left;spacingLeft=12;verticalAlign=middle;strokeColor=#D5E2DB;fillColor=#F6FAF7;fontColor=#153F35;fontSize=13;" value="management_factor · numeric" vertex="1">
+          <mxGeometry height="36" width="350" y="694" as="geometry" />
+        </mxCell>
+        <mxCell id="calculation-user_id" parent="calculation" style="shape=rectangle;html=0;rounded=0;align=left;spacingLeft=12;verticalAlign=middle;strokeColor=#D5E2DB;fillColor=#F6FAF7;fontColor=#153F35;fontSize=15;" value="user_id · FK → auth_user.id · NOT NULL" vertex="1">
+          <mxGeometry height="36" width="350" y="118" as="geometry" />
+        </mxCell>
+        <mxCell id="note-0" parent="1" style="text;html=0;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=15;fontColor=#385B50;fontStyle=0;" value="¹ Для месяца заполняется period_month, для года — period_year. Февраль — 28 суток, год — 365 суток." vertex="1">
+          <mxGeometry height="34" width="1080" x="45" y="917" as="geometry" />
+        </mxCell>
+        <mxCell id="route_leg" parent="1" style="swimlane;html=0;horizontal=1;startSize=46;collapsible=0;rounded=0;fillColor=#20594B;swimlaneFillColor=#FFFFFF;strokeColor=#86A99D;fontColor=#FFFFFF;fontSize=18;fontStyle=1;align=left;spacingLeft=14;verticalAlign=middle;" value="Дневной участок · route_leg" vertex="1">
+          <mxGeometry height="262" width="350" x="925" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="route_leg-id" parent="route_leg" style="shape=rectangle;html=0;rounded=0;align=left;spacingLeft=12;verticalAlign=middle;strokeColor=#D5E2DB;fillColor=#F6FAF7;fontColor=#153F35;fontSize=15;" value="id · PK" vertex="1">
+          <mxGeometry height="36" width="350" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="route_leg-calc" parent="route_leg" style="shape=rectangle;html=0;rounded=0;align=left;spacingLeft=12;verticalAlign=middle;strokeColor=#D5E2DB;fillColor=#F6FAF7;fontColor=#153F35;fontSize=15;" value="calculation_id · FK → calculation" vertex="1">
+          <mxGeometry height="36" width="350" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="route_leg-day" parent="route_leg" style="shape=rectangle;html=0;rounded=0;align=left;spacingLeft=12;verticalAlign=middle;strokeColor=#D5E2DB;fillColor=#F6FAF7;fontColor=#153F35;fontSize=15;" value="day_no · номер дня" vertex="1">
+          <mxGeometry height="36" width="350" y="118" as="geometry" />
+        </mxCell>
+        <mxCell id="route_leg-hours" parent="route_leg" style="shape=rectangle;html=0;rounded=0;align=left;spacingLeft=12;verticalAlign=middle;strokeColor=#D5E2DB;fillColor=#F6FAF7;fontColor=#153F35;fontSize=15;" value="passage_hours · часы с остановками" vertex="1">
+          <mxGeometry height="36" width="350" y="154" as="geometry" />
+        </mxCell>
+        <mxCell id="route_leg-distance" parent="route_leg" style="shape=rectangle;html=0;rounded=0;align=left;spacingLeft=12;verticalAlign=middle;strokeColor=#D5E2DB;fillColor=#F6FAF7;fontColor=#153F35;fontSize=15;" value="distance_km · длина участка, км" vertex="1">
+          <mxGeometry height="36" width="350" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="route_leg-gap" parent="route_leg" style="shape=rectangle;html=0;rounded=0;align=left;spacingLeft=12;verticalAlign=middle;strokeColor=#D5E2DB;fillColor=#F6FAF7;fontColor=#153F35;fontSize=15;" value="group_gap_km · интервал между группами, км" vertex="1">
+          <mxGeometry height="36" width="350" y="226" as="geometry" />
+        </mxCell>
+        <mxCell id="calculation-to-leg" edge="1" parent="1" source="calculation" style="edgeStyle=orthogonalEdgeStyle;rounded=0;startArrow=ERone;endArrow=ERzeroToMany;strokeColor=#356A59;strokeWidth=2;exitX=1;exitY=0;exitDy=23;exitPerimeter=0;entryX=0;entryY=0;entryDy=23;entryPerimeter=0;" target="route_leg">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="leg-rule-0" parent="1" style="text;html=0;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=15;fontColor=#385B50;fontStyle=0;" value="Расчёт по участкам: по одной записи на каждый день похода. Для автономного маршрута используем минимум групп/сутки по всем дням." vertex="1">
+          <mxGeometry height="34" width="1540" x="45" y="951" as="geometry" />
+        </mxCell>
+        <mxCell id="leg-rule-1" parent="1" style="text;html=0;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=15;fontColor=#385B50;fontStyle=0;" value="Для автономного похода можно ввести готовый минимум групп в сутки. Тогда данные по участкам не требуются." vertex="1">
+          <mxGeometry height="34" width="1540" x="45" y="985" as="geometry" />
+        </mxCell>
+        <mxCell id="potential-capacity-rule" parent="1" style="text;html=0;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=15;fontColor=#385B50;fontStyle=0;" value="Четыре поправочных коэффициента вводятся вручную (numeric). Потенциальная ёмкость = базовая ёмкость × произведение четырёх коэффициентов." vertex="1">
+          <mxGeometry height="34" width="1540" x="45" y="1019" as="geometry" />
+        </mxCell>
+        <mxCell id="management-capacity-rule" parent="1" style="text;html=0;align=left;verticalAlign=middle;strokeColor=none;fillColor=none;fontFamily=Helvetica;fontSize=15;fontColor=#385B50;fontStyle=0;" value="Коэффициент управленческой ёмкости вводится вручную. ПДРЕ маршрута = потенциальная ёмкость × management_factor." vertex="1">
+          <mxGeometry height="34" width="1540" x="45" y="1053" as="geometry" />
+        </mxCell>
+        <mxCell id="auth_user" parent="1" style="swimlane;html=0;horizontal=1;startSize=46;collapsible=0;rounded=0;fillColor=#20594B;swimlaneFillColor=#FFFFFF;strokeColor=#86A99D;fontColor=#FFFFFF;fontSize=18;fontStyle=1;align=left;spacingLeft=14;verticalAlign=middle;" value="Пользователь · auth_user" vertex="1">
+          <mxGeometry height="82" width="350" x="45" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="auth_user-id" parent="auth_user" style="shape=rectangle;html=0;rounded=0;align=left;spacingLeft=12;verticalAlign=middle;strokeColor=#D5E2DB;fillColor=#F6FAF7;fontColor=#153F35;fontSize=15;" value="id   ·   PK" vertex="1">
+          <mxGeometry height="36" width="350" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="user-to-calculation" edge="1" parent="1" source="auth_user" style="edgeStyle=orthogonalEdgeStyle;rounded=0;startArrow=ERone;endArrow=ERzeroToMany;strokeColor=#356A59;strokeWidth=2;exitX=1;exitY=0;exitDy=23;exitPerimeter=0;entryX=0;entryY=0;entryDy=23;entryPerimeter=0;" target="calculation">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
